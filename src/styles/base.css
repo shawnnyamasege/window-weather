@@ -31,8 +31,8 @@
   --blur-strong: blur(12px);
   
   /* Gradients */
-  --gradient-glass: linear-gradient(135deg, rgba(125, 179, 171, 0.3), rgba(255, 255, 255, 0.1));
-  --gradient-overlay: linear-gradient(135deg, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.3));
+  --gradient-glass:   blue rgb(0, 6, 59); 
+  --gradient-overlay: linear-gradient(135deg, rgba(7, 5, 107, 0.1), rgba(7, 14, 104, 0.3));
 }
 
 /* Reset and base styles */
@@ -43,7 +43,7 @@
 }
 
 body {
-  font-family: "Schibsted Grotesk", Geneva, Verdana, sans-serif;
+  font-family: "Schibsted Grotesk", "Freeman", "Afacad", "Tauri";
   overflow: hidden;
   font-weight: 400;
 }
